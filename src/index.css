@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Natural Tones Palette based on Design HTML */
+  --color-brand-50: #F7F8F2;
+  --color-brand-100: #F0F2E8;
+  --color-brand-200: #E9EDC9;
+  --color-brand-300: #CCD5AE;
+  --color-brand-400: #A3AD9F;
+  --color-brand-500: #5A6D56;
+  --color-brand-600: #4B5C47;
+  --color-brand-700: #3A4537;
+  --color-brand-800: #2C332A;
+  --color-brand-900: #1F241E;
+  --color-brand-950: #121511;
+
+  --color-gold-50: #fdfbf7;
+  --color-gold-100: #fbf5e6;
+  --color-gold-200: #f4e6c3;
+  --color-gold-300: #ebd292;
+  --color-gold-400: #dfb65b;
+  --color-gold-500: #cf9a34;
+  --color-gold-600: #b57d27;
+  --color-gold-700: #976020;
+  --color-gold-800: #7a4c1e;
+  --color-gold-900: #643f1c;
+  --color-gold-950: #3a210c;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased text-brand-800 bg-brand-50 selection:bg-brand-200 selection:text-brand-900 scroll-smooth;
+  }
+}
+
+/* Custom aesthetics for a premium healthcare clinic */
+.glass-panel {
+  @apply bg-white/80 backdrop-blur-md border border-slate-100 shadow-sm shadow-slate-100/40;
+}
+
+.glow-btn {
+  @apply relative overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-brand-500/20 active:scale-[0.98];
+}
